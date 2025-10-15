@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<head>
+    <title>Java Scripts data types</title>
+</head>
+<body>
+    <script>
+    let x = 10
+    document.write("Type of X is  " + typeof(x)+"<br>")
+    x="Java Script"
+    document.write("Type of X is  " + typeof(x)+"<br>")
+    x=true
+    document.write("Type of X is  " + typeof(x)+"<br>")
+    x=null
+    document.write("Type of X is  " +typeof(x)+"<br>")
+
+    
+    </script>
+    </body>
+</html>
+<script>
+    function Student(regno,name)
+    {
+      this.regno = regno;
+      this.name = name;
+    }
+let ob1 = new Student(1,"Smith");
+let ob2 = new Student(2,"John")
+document.writeln("Properties of ob1 are " +"<br>")
+for(i in ob1)
+{
+  document.writeln(i + "<br>")
+}
+document.writeln("Properties of ob2 are " +"<br>")
+for(i in ob2)
+{
+  document.writeln(i + "<br>")
+}
+  </script>
+  
